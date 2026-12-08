@@ -1,9 +1,9 @@
 
 # Hello, I'm Junaid Mohammed!
 
-**B.S. in Information Technology** — Kennesaw State University  
 **M.S. in Cybersecurity** — Georgia Institute of Technology (Expected 2028)
-**A.A.S. in Cybersecurity** — Chattahoochee Technical College  
+**B.S. in Information Technology** — Kennesaw State University  
+
 
 ## Awards & Recognition
 
